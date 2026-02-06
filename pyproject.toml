@@ -1,5 +1,5 @@
 [project]
-name = "tailscale-mcp"
+name = "iflow-mcp_mrnugget-tailscale-mcp"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
@@ -8,3 +8,6 @@ dependencies = [
     "httpx>=0.28.1",
     "mcp[cli]>=1.2.0",
 ]
+
+[project.scripts]
+tailscale = "tailscale:main"
